@@ -6,7 +6,7 @@ N_ITERS = 100
 
 
 def benchmark(func, target, array):
-    """Measures the time it takes a search func to find target in an array.
+    """Measures the time it takes a search func to find the target in an array.
 
     Args:
         func (function): The function to test
@@ -22,7 +22,7 @@ def compute_avg_time(func, array):
     """Measures the average time it takes a search func to find N_ITERS targets
     in an array.
 
-    Targets should be random chosen to be anywhere within the array range OR OUTSIDE IT
+    Targets should be randomly chosen to be anywhere within the array range OR OUTSIDE IT
 
     Args:
         func (function): The search function to test
@@ -35,7 +35,7 @@ def compute_avg_time(func, array):
 
 def sweep_of_sizes(func, size_list):
     """Measures the average time it takes a search func to find N_ITERS targets
-    in arrays of different sizes.
+    in sorted arrays of different sizes.
 
     Args:
         func (function): The search function to test
@@ -87,7 +87,7 @@ def test_display_results(func):
 
 
 if __name__ == "__main__":
-    curr = linear_search
+    curr = linear_search #You can change this to the other search functions if you want!
     test_benchmark(curr)
     # test_compute_avg_time(curr)
     # test_sweep_of_sizes(curr)
